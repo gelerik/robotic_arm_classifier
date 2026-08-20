@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Base YOLO weights (downloaded automatically on first training)
+yolov8n.pt
+
+# Dataset (regenerate with dataset_builder.py)
+dataset/
+
+# Training artifacts — keep only best weights and metrics
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/yolov8_bolt_nut/
+runs/detect/yolov8_bolt_nut/*
+!runs/detect/yolov8_bolt_nut/weights/
+runs/detect/yolov8_bolt_nut/weights/*
+!runs/detect/yolov8_bolt_nut/weights/best.pt
+!runs/detect/yolov8_bolt_nut/results.csv
