@@ -30,7 +30,7 @@
 
 Виртуальная камера показывает рабочее пространство, а YOLOv8 определяет классы и расположение деталей.
 
-<img src="demontrations/Robot_vision.gif" width="700">
+<img src="demontrations/Robot_vision.gif" width="400">
 
 ---
 
